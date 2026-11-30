@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Misbah Uddin, applied AI engineer in Hyderabad</title>
+<meta name="description" content="Misbah Uddin builds RAG systems that cite their sources, computer vision pipelines and real-time audio apps. Open to GenAI and Forward Deployed roles, Hyderabad or remote.">
+<meta property="og:title" content="Misbah Uddin, applied AI engineer">
+<meta property="og:description" content="AI that shows its work: RAG with citations, computer vision at 97.7% accuracy, and one pair of earbuds for two phones.">
+<meta name="theme-color" content="#181715">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23181715'/%3E%3Ctext x='32' y='48' font-family='Impact,sans-serif' font-size='44' text-anchor='middle' fill='%23bfb21a'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton:wght@400&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/style.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__ready){document.documentElement.classList.remove('js')}},5000)</script>
+</head>
+<body>
+
+<div class="loader" aria-hidden="true">
+  <span class="loader-name">Misbah Uddin</span>
+  <span class="loader-count"><span id="count">0</span></span>
+</div>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="cursor" aria-hidden="true"></div>
+
+<main>
+
+<!-- HERO: name band and rails -->
+<section class="hero" id="top" data-shape="brain">
+  <div class="band">
+    <h1 class="name" aria-label="Misbah Uddin, applied AI engineer"><span class="name-line" aria-hidden="true">Misbah Uddin</span></h1>
+    <p class="band-sub">Applied AI engineer in Hyderabad. I build RAG systems and computer vision.</p>
+  </div>
+  <nav class="links" aria-label="Sections">
+    <a class="tile link-tile" href="#ask">Ask my portfolio</a>
+    <a class="tile link-tile" href="#work">Work</a>
+    <a class="tile link-tile" href="#experience">Experience</a>
+    <a class="tile link-tile" href="#contact">Contact</a>
+  </nav>
+  <div class="rails">
+    <div class="rail-left">
+      <figure class="tile photo-tile">
+        <img src="/img/charminar-hyderabad-1.jpg" width="1400" height="1977" alt="The Charminar in Hyderabad, with auto-rickshaws in the street below" decoding="async">
+      </figure>
+      <ul class="tile facts">
+        <li>B.Tech, Data Science, 2026</li>
+        <li>Generative AI Intern at SmartBridge</li>
+        <li>Hyderabad, India</li>
+        <li>Python, React, FastAPI</li>
+        <li>Open to GenAI and Forward Deployed Engineer roles</li>
+      </ul>
+    </div>
+    <div class="window">
+      <p class="window-hint" aria-hidden="true">Move your cursor through the field</p>
+      <div class="tile statement">
+        <p>I build AI that shows its work: answers that cite their source, and say “not found” instead of guessing.</p>
+      </div>
+    </div>
+    <div class="rail-right">
+      <p class="tile c1"><strong>97.7%</strong> detection accuracy on vehicle entry and exit</p>
+      <p class="tile c2"><strong>4 phones</strong> mixed into one pair of earbuds</p>
+      <p class="tile c3"><strong>Every answer</strong> cites its file and page</p>
+      <p class="tile c4"><strong>7 projects</strong> built end to end</p>
+      <a class="tile c5 action" href="#contact" data-magnetic><span>Hire me</span><span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- LIVE THING: ask my portfolio -->
+<section class="ask" id="ask" data-shape="chunks">
+  <div class="ask-left" data-reveal>
+    <h2 class="head">Ask my portfolio</h2>
+    <p class="lead">A small retrieval system, like the ones I build. It answers only from this page and names the part it used. If the answer isn’t here, it says so.</p>
+    <form class="ask-form" id="ask-form" autocomplete="off">
+      <label class="sr-only" for="q">Your question</label>
+      <input id="q" name="q" type="text" placeholder="What has he built with RAG?" maxlength="140">
+      <button type="submit" class="btn" data-magnetic>Ask</button>
+    </form>
+    <div class="chips" aria-label="Example questions">
+      <button type="button" class="chip">What is SplitBuds?</button>
+      <button type="button" class="chip">Where did he study?</button>
+      <button type="button" class="chip">Does he know FastAPI?</button>
+      <button type="button" class="chip">What's his favourite pizza?</button>
+    </div>
+  </div>
+  <div class="ask-right" data-reveal>
+    <div class="answer" id="answer" aria-live="polite">
+      <p class="answer-q" id="answer-q">Try a question on the left.</p>
+      <p class="answer-text" id="answer-text">The page is split into <span id="chunk-count">40</span> chunks. Your question is scored against every chunk, the best match is returned word for word, and the source is linked so you can check it.</p>
+      <p class="answer-src" id="answer-src"></p>
+    </div>
+  </div>
+</section>
+
+<!-- WORK: names passing a held square -->
+<section class="work" id="work">
+  <h2 class="work-head">Selected work</h2>
+  <div class="work-stage">
+    <div class="frame-wrap">
+      <div class="frame" id="frame">
+        <div class="frame-item is-on" data-for="splitbuds" data-ui>
+          <div class="ui ui-split">
+            <div class="ui-row"><span>Phone A</span><span class="ui-arrow">→</span><span>Left ear</span></div>
+            <div class="ui-row"><span>Phone B</span><span class="ui-arrow">→</span><span>Right ear</span></div>
+            <div class="ui-row ui-dim"><span>Host phone streams over Wi-Fi</span></div>
+            <div class="ui-meter"><i style="--h:.6"></i><i style="--h:.9"></i><i style="--h:.4"></i><i style="--h:.75"></i><i style="--h:.5"></i><i style="--h:.85"></i><i style="--h:.3"></i><i style="--h:.65"></i></div>
+          </div>
+        </div>
+        <div class="frame-item" data-for="pdfs" data-ui>
+          <div class="ui ui-chat">
+            <p class="ui-q">What does the index store with each chunk?</p>
+            <p class="ui-a">Its source file and page, so every answer can cite them.</p>
+            <p class="ui-cite">notes.pdf · page 3</p>
+            <p class="ui-q">Who won the 1998 World Cup?</p>
+            <p class="ui-a ui-refuse">Not found in your PDFs.</p>
+          </div>
+        </div>
+        <div class="frame-item" data-for="careconnect" data-ui>
+          <div class="ui ui-triage">
+            <p class="ui-sev">Severity: high</p>
+            <p>Chest pain, shortness of breath</p>
+            <p class="ui-dim">NLP severity check, then LLM summary</p>
+            <p class="ui-ok">Alert email sent to on-call staff</p>
+          </div>
+        </div>
+        <div class="frame-item" data-for="vehicles">
+          <video class="frame-video" muted loop playsinline preload="none" poster="/img/vehicle-poster.jpg" aria-label="Test footage from the vehicle logging project: motorbikes leaving a college gate">
+            <source src="/img/vehicle-loop.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="frame-item" data-for="talentai" data-ui>
+          <div class="ui ui-rank">
+            <p class="ui-dim">Ranked against: GenAI Engineer</p>
+            <p><span>Résumé 14</span><b style="--w:.92"></b></p>
+            <p><span>Résumé 03</span><b style="--w:.78"></b></p>
+            <p><span>Résumé 21</span><b style="--w:.61"></b></p>
+            <p><span>Résumé 08</span><b style="--w:.44"></b></p>
+          </div>
+        </div>
+        <div class="frame-item" data-for="helmet" data-ui>
+          <div class="ui ui-helmet">
+            <div class="ui-scene">
+              <span class="box ok" style="--x:8%;--y:22%;--w:26%;--h:56%"><em>helmet</em></span>
+              <span class="box bad" style="--x:40%;--y:14%;--w:24%;--h:62%"><em>no helmet</em></span>
+              <span class="box ok" style="--x:70%;--y:28%;--w:22%;--h:50%"><em>helmet</em></span>
+            </div>
+            <p class="ui-dim">Live video · rider without a helmet logged</p>
+          </div>
+        </div>
+        <div class="frame-item" data-for="mood" data-ui>
+          <div class="ui ui-mood">
+            <p class="ui-big">:)</p>
+            <p>Expression read from the camera</p>
+            <p class="ui-dim">Mapped to tempo and energy, then to tracks</p>
+          </div>
+        </div>
+      </div>
+      <div class="frame-facts"><p id="frame-kind">Android, Windows</p><p id="frame-year">In progress, v0.10</p></div>
+    </div>
+    <ul class="names">
+      <li><a href="#case-splitbuds" data-key="splitbuds" data-kind="Android, Windows" data-year="In progress, v0.10">SplitBuds</a></li>
+      <li><a href="#case-pdfs" data-key="pdfs" data-kind="RAG with the Gemini API" data-year="Python, Streamlit">Chat with PDFs</a></li>
+      <li><a href="#case-careconnect" data-key="careconnect" data-kind="Healthcare AI" data-year="Built at SmartBridge">CareConnect</a></li>
+      <li><a href="#case-vehicles" data-key="vehicles" data-kind="Computer vision" data-year="97.7% accuracy">Vehicle log</a></li>
+      <li><a href="#case-talentai" data-key="talentai" data-kind="HR tech" data-year="Built at SmartBridge">TalentAI</a></li>
+      <li><a href="#case-helmet" data-key="helmet" data-kind="Real-time vision" data-year="YOLOv8, OpenCV">Helmet watch</a></li>
+      <li><a href="#case-mood" data-key="mood" data-kind="Emotion AI" data-year="Mobile inference">Mood music</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- CASE FILES -->
+<section class="cases" id="cases">
+  <h2 class="head cases-head" data-reveal>How each one works</h2>
+
+  <article class="case" id="case-splitbuds" data-reveal>
+    <header>
+      <h3>SplitBuds</h3>
+      <p class="meta">In progress, v0.10 · Android and Windows</p>
+    </header>
+    <div class="case-body">
+      <p>Two people share one pair of earbuds, and each hears their own phone in one ear. The app captures audio from both phones, streams it over Wi-Fi or a hotspot, and sends each stream to a different earbud on the host phone. I’ve tested it on two real phones.</p>
+      <p>It now mixes audio from up to 4 devices into one pair of earbuds and streams one device to up to 8 listeners. There’s also a companion Windows app. I built it with Claude Code for AI-assisted development.</p>
+      <p class="stack">Java · Android · C# · Audio streaming · Claude Code</p>
+    </div>
+  </article>
+
+  <article class="case" id="case-pdfs" data-reveal>
+    <header>
+      <h3>Chat with your PDFs</h3>
+      <p class="meta">RAG assistant · Gemini API</p>
+    </header>
+    <div class="case-body">
+      <p>A question-answering assistant for PDFs that cites the source file and page for every answer. It splits documents into overlapping chunks of about 800 characters, tags each with its source, and indexes them in ChromaDB for semantic search.</p>
+      <p>The model answers only from the top 4 retrieved chunks, so it says “not found” instead of guessing. I checked cited answers and refusals with test cases. If Gemini Flash is overloaded, the app falls back to Flash-Lite automatically.</p>
+      <p class="stack">Python · Gemini · ChromaDB · pypdf · Streamlit</p>
+    </div>
+  </article>
+
+  <article class="case" id="case-careconnect" data-reveal>
+    <header>
+      <h3>CareConnect</h3>
+      <p class="meta">AI patient triage · Built at SmartBridge</p>
+    </header>
+    <div class="case-body">
+      <p>A triage platform that flags how severe each case is and sends automated email alerts. It combines an LLM with NLP-based severity detection and an alerting workflow.</p>
+      <p class="stack">LLM · NLP · Python · Email automation</p>
+    </div>
+  </article>
+
+  <article class="case case-wide" id="case-vehicles" data-reveal>
+    <header>
+      <h3>Vehicle entry and exit log</h3>
+      <p class="meta">Computer vision · Full stack</p>
+    </header>
+    <div class="case-body">
+      <p>Logs vehicle entries and exits automatically with 97.7% detection accuracy. YOLOv8 inference and OpenCV frame processing feed a SQLAlchemy schema of vehicles, tracking states and license plates, served through FastAPI. The dashboard is built in Next.js.</p>
+      <p class="stack">YOLOv8 · OpenCV · FastAPI · SQLAlchemy · Next.js</p>
+    </div>
+    <figure class="case-pic">
+      <img src="/img/plates0.jpg" width="1200" height="630" alt="A validation batch from the licence plate detector, each plate boxed with its confidence score" loading="lazy">
+      <figcaption>Licence plate detector on a validation batch, with confidence scores</figcaption>
+    </figure>
+  </article>
+
+  <article class="case" id="case-talentai" data-reveal>
+    <header>
+      <h3>TalentAI</h3>
+      <p class="meta">Resume ranking · Built at SmartBridge</p>
+    </header>
+    <div class="case-body">
+      <p>A resume-ranking platform with secure JWT login and a built-in AI chatbot. TalentAI, the pipeline behind it, parses resumes and scores skills. React on the front end, Python services behind it.</p>
+      <p class="stack">React · Python · JWT · LLM chatbot</p>
+    </div>
+  </article>
+
+  <article class="case" id="case-helmet" data-reveal>
+    <header>
+      <h3>Helmet watch</h3>
+      <p class="meta">Real-time computer vision</p>
+    </header>
+    <div class="case-body">
+      <p>A real-time system that spots riders without helmets in live traffic video and logs them automatically. It uses an optimized model and separate pipeline stages to keep latency low.</p>
+      <p class="stack">YOLOv8 · OpenCV</p>
+    </div>
+  </article>
+
+  <article class="case" id="case-mood" data-reveal>
+    <header>
+      <h3>Mood music</h3>
+      <p class="meta">Emotion AI · Mobile inference</p>
+    </header>
+    <div class="case-body">
+      <p>Recommends music from a user’s facial expression. The output of an emotion-recognition model is mapped to recommendations that fit the context, and it’s tuned to run fast on mobile.</p>
+      <p class="stack">Deep learning · Emotion recognition</p>
+    </div>
+  </article>
+</section>
+
+<!-- EXPERIENCE: pinned title, entries pass -->
+<section class="experience" id="experience">
+  <div class="pin">
+    <h2 class="pin-title">SmartBridge</h2>
+    <p class="exp-role">Generative AI Intern</p>
+    <p class="exp-org">SmartBridge Educational Services, via FlipNow Solutions · Technical Intern, Software Development · Oct 2026 to now · Hyderabad</p>
+  </div>
+  <div class="exp-flow">
+    <figure class="exp-item exp-pic" data-reveal>
+      <img src="/img/charminar-hyderabad-telangana.jpg" width="1400" height="1050" alt="The Charminar seen down a busy street in Hyderabad" loading="lazy">
+      <figcaption>Hyderabad, where the team is based</figcaption>
+    </figure>
+    <div class="exp-item" data-reveal>
+      <p class="exp-k">Skill Wallet</p>
+      <p>I took GenAI features for SmartBridge’s Skill Wallet product from requirements through testing and hand-over. I worked with the product and delivery teams to add LLM, RAG and prompt-engineered parts to the existing platform.</p>
+    </div>
+    <div class="exp-item" data-reveal>
+      <p class="exp-k">Grounded answers</p>
+      <p>I built RAG pipelines with system prompts, few-shot examples and structured JSON outputs, so every answer is tied to the source it came from.</p>
+    </div>
+    <div class="exp-item" data-reveal>
+      <p class="exp-k">Two products</p>
+      <p>I built CareConnect, for patient triage, and TalentAI, for resume parsing and skill scoring.</p>
+    </div>
+    <div class="exp-item" data-reveal>
+      <p class="exp-k">Teaching the team</p>
+      <p>I prepared and led knowledge-transfer sessions for the team on RAG, Transformers and REST APIs.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLKIT: one-size name columns -->
+<section class="toolkit" id="toolkit">
+  <h2 class="toolkit-head" data-reveal>Toolkit</h2>
+  <div class="tk-grid" data-reveal>
+    <div class="tk-col">
+      <div class="tk-group">
+        <p class="tk-name">Generative AI</p>
+        <ul>
+          <li data-d="Retrieval-augmented generation with citations on every answer.">RAG</li>
+          <li data-d="System prompts and few-shot examples, tested against real cases.">Prompt engineering</li>
+          <li data-d="JSON outputs that the rest of the app can trust and parse.">Structured outputs</li>
+          <li data-d="Embedding chunks and searching them by meaning, in ChromaDB.">Embeddings, vector search</li>
+          <li data-d="LLMs that call tools and take steps toward a goal.">AI agents</li>
+          <li data-d="Switching to a lighter model when the main one is overloaded.">Model fallback</li>
+          <li data-d="Test cases for correct answers and for refusals.">LLM evaluation</li>
+          <li data-d="AI-assisted development; SplitBuds was built with it.">Claude Code, MCP</li>
+        </ul>
+        <p class="tk-sum">LLM features that cite sources and refuse when unsure.</p>
+      </div>
+      <div class="tk-group">
+        <p class="tk-name">Data</p>
+        <ul>
+          <li data-d="Relational databases for real apps.">PostgreSQL, MySQL, SQLite</li>
+          <li data-d="Document storage when the shape varies.">MongoDB</li>
+          <li data-d="The ORM behind the vehicle log’s schema.">SQLAlchemy</li>
+          <li data-d="The vector store behind Chat with your PDFs.">ChromaDB</li>
+        </ul>
+        <p class="tk-sum">SQL, documents and vectors.</p>
+      </div>
+    </div>
+    <div class="tk-col">
+      <div class="tk-group">
+        <p class="tk-name">AI and ML</p>
+        <ul>
+          <li data-d="Training and running deep learning models.">PyTorch, TensorFlow</li>
+          <li data-d="Classical models and evaluation.">Scikit-learn</li>
+          <li data-d="Object detection for vehicles, plates and helmets.">YOLOv8</li>
+          <li data-d="Frame processing for real-time video.">OpenCV</li>
+          <li data-d="Text processing and NLP pipelines.">NLTK, SpaCy</li>
+        </ul>
+        <p class="tk-sum">Vision and language models, trained and shipped.</p>
+      </div>
+      <div class="tk-group">
+        <p class="tk-name">Languages</p>
+        <ul>
+          <li data-d="My main language, from models to APIs.">Python</li>
+          <li data-d="Front ends in React and Next.js.">TypeScript, JavaScript</li>
+          <li data-d="SplitBuds on Android.">Java</li>
+          <li data-d="Queries, schemas and data work.">SQL</li>
+          <li data-d="Systems basics and scripting.">C, Bash</li>
+        </ul>
+        <p class="tk-sum">Python first, typed JavaScript second.</p>
+      </div>
+    </div>
+    <div class="tk-col">
+      <div class="tk-group">
+        <p class="tk-name">Full stack and APIs</p>
+        <ul>
+          <li data-d="Python services behind the vehicle log and RAG apps.">FastAPI, Flask</li>
+          <li data-d="JavaScript services.">Node.js</li>
+          <li data-d="Dashboards and product front ends.">React, Next.js</li>
+          <li data-d="Clean, documented endpoints.">REST</li>
+          <li data-d="Secure login for the resume platform.">JWT auth</li>
+          <li data-d="Fast interfaces for AI demos.">Streamlit</li>
+        </ul>
+        <p class="tk-sum">End to end, from model to interface.</p>
+      </div>
+      <div class="tk-group">
+        <p class="tk-name">Tools</p>
+        <ul>
+          <li data-d="Version control on every project.">Git, GitHub</li>
+          <li data-d="Containers for repeatable deploys.">Docker</li>
+          <li data-d="Where most of it runs.">Linux</li>
+          <li data-d="Designing systems before building them.">System design</li>
+          <li data-d="Checking that the thing really works.">Testing and validation</li>
+          <li data-d="Docs and hand-over notes people can use.">Technical writing</li>
+        </ul>
+        <p class="tk-sum">The habits that make it ship.</p>
+      </div>
+    </div>
+    <p class="tk-desc" id="tk-desc" aria-live="polite">Point at any skill to see where I’ve used it.</p>
+  </div>
+</section>
+
+<!-- LIST: timeline at one type size -->
+<section class="timeline" id="timeline">
+  <h2 class="tl-day">Education and experience</h2>
+  <table class="tl">
+    <caption class="sr-only">Education and experience, newest first</caption>
+    <thead class="sr-only"><tr><th>What</th><th>Where</th><th>City</th><th>When</th></tr></thead>
+    <tbody>
+      <tr data-reveal><td>Generative AI Intern</td><td>SmartBridge</td><td>Hyderabad</td><td>Oct 2026 – now</td></tr>
+      <tr data-reveal><td>SplitBuds v0.10</td><td>Own project</td><td>Android, Windows</td><td>In progress</td></tr>
+      <tr data-reveal><td>B.Tech, Data Science</td><td>Lords Institute</td><td>Hyderabad</td><td>Sep 2022 – Jun 2026</td></tr>
+      <tr data-reveal class="tl-note"><td colspan="4">Coursework: algorithms, DBMS, operating systems, networks, AI, machine learning, software engineering</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- SIGNATURE: marquee -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Applied AI engineer · RAG that cites its sources · Computer vision · Hyderabad or remote · </span>
+    <span>Applied AI engineer · RAG that cites its sources · Computer vision · Hyderabad or remote · </span>
+  </div>
+</div>
+
+<!-- CONTACT: the email as display type -->
+<section class="contact" id="contact" data-shape="galaxy">
+  <h2 class="contact-line">Building something with LLMs? Tell me about the role.</h2>
+  <a class="email" href="mailto:misbahelegaent@gmail.com?subject=Let%27s%20talk%20about%20a%20role" data-magnetic-text>misbahelegaent@<br class="br-sm">gmail.com</a>
+  <div class="contact-foot">
+    <p>Hyderabad, India · Open to remote</p>
+    <p class="contact-links">
+      <a href="https://www.linkedin.com/in/misbah-uddin-46411328a/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/Misbahh04" target="_blank" rel="noopener">GitHub</a>
+      <a href="/resume.pdf" target="_blank" rel="noopener">Résumé</a>
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p class="footer-name" aria-hidden="true">Misbah Uddin</p>
+  <div class="footer-row">
+    <ul class="places">
+      <li><a href="mailto:misbahelegaent@gmail.com">misbahelegaent@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/misbah-uddin-46411328a/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://github.com/Misbahh04" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+    <div class="footer-cols">
+      <ul><li><a href="#ask">Ask</a></li><li><a href="#work">Work</a></li><li><a href="#cases">Case files</a></li></ul>
+      <ul><li><a href="#experience">Experience</a></li><li><a href="#toolkit">Toolkit</a></li><li><a href="#timeline">Education</a></li></ul>
+      <ul><li><a href="/resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a></li><li><a href="#contact">Contact</a></li></ul>
+    </div>
+  </div>
+  <p class="credits">Photographs of the Charminar: “Charminar Hyderabad 1” by DidierTais and “Charminar, Hyderabad, Telangana” by Hari Om Prakash, both CC BY-SA 3.0 via Wikimedia Commons. Vehicle footage and detector output are from my own project.</p>
+  <div class="footer-last">
+    <p>© 2026 Mohd Khaja Misbah Uddin</p>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
