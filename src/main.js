@@ -153,14 +153,6 @@ if (!reduced) {
     xPercent: -6, ease: 'none',
     scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true },
   });
-  gsap.fromTo('.photo-tile img', { scale: 1.18 }, {
-    scale: 1, ease: 'none',
-    scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true },
-  });
-  gsap.fromTo('.exp-pic img', { scale: 1.15 }, {
-    scale: 1, ease: 'none',
-    scrollTrigger: { trigger: '.exp-pic', start: 'top bottom', end: 'bottom top', scrub: true },
-  });
   gsap.fromTo('.case-pic img', { scale: 1.08 }, {
     scale: 1, ease: 'none',
     scrollTrigger: { trigger: '.case-pic', start: 'top bottom', end: 'bottom top', scrub: true },
