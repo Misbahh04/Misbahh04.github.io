@@ -62,7 +62,7 @@
       <p class="tile c1"><strong>97.7%</strong> detection accuracy on vehicle entry and exit</p>
       <p class="tile c2"><strong>4 phones</strong> mixed into one pair of earbuds</p>
       <p class="tile c3"><strong>Every answer</strong> cites its file and page</p>
-      <p class="tile c4"><strong>7 projects</strong> built end to end</p>
+      <p class="tile c4"><strong>8 projects</strong> built end to end</p>
       <a class="tile c5 action" href="#contact" data-magnetic><span>Hire me</span><span class="arrow" aria-hidden="true">→</span></a>
     </div>
   </div>
@@ -106,6 +106,16 @@
             <div class="ui-row"><span>Phone B</span><span class="ui-arrow">→</span><span>Right ear</span></div>
             <div class="ui-row ui-dim"><span>Host phone streams over Wi-Fi</span></div>
             <div class="ui-meter"><i style="--h:.6"></i><i style="--h:.9"></i><i style="--h:.4"></i><i style="--h:.75"></i><i style="--h:.5"></i><i style="--h:.85"></i><i style="--h:.3"></i><i style="--h:.65"></i></div>
+          </div>
+        </div>
+        <div class="frame-item" data-for="omnirag" data-ui>
+          <div class="ui ui-rank">
+            <p class="ui-dim">LLM calls per question</p>
+            <p><span>Naive</span><b style="--w:.17"></b></p>
+            <p><span>HyDE</span><b style="--w:.33"></b></p>
+            <p><span>CRAG</span><b style="--w:.33"></b></p>
+            <p><span>Advanced</span><b style="--w:.5"></b></p>
+            <p><span>Agentic</span><b style="--w:1"></b></p>
           </div>
         </div>
         <div class="frame-item" data-for="pdfs" data-ui>
@@ -161,6 +171,7 @@
     </div>
     <ul class="names">
       <li><a href="#case-splitbuds" data-key="splitbuds" data-kind="Android, Windows" data-year="In progress, v0.10">SplitBuds</a></li>
+      <li><a href="#case-omnirag" data-key="omnirag" data-kind="7 RAG architectures compared" data-year="FastAPI, LangGraph, React">OmniRAG</a></li>
       <li><a href="#case-pdfs" data-key="pdfs" data-kind="RAG with the Gemini API" data-year="Python, Streamlit">Chat with PDFs</a></li>
       <li><a href="#case-careconnect" data-key="careconnect" data-kind="Healthcare AI" data-year="Built at SmartBridge">CareConnect</a></li>
       <li><a href="#case-vehicles" data-key="vehicles" data-kind="Computer vision" data-year="97.7% accuracy">Vehicle log</a></li>
@@ -184,6 +195,18 @@
       <p>Two people share one pair of earbuds, and each hears their own phone in one ear. The app captures audio from both phones, streams it over Wi-Fi or a hotspot, and sends each stream to a different earbud on the host phone. I’ve tested it on two real phones.</p>
       <p>It now mixes audio from up to 4 devices into one pair of earbuds and streams one device to up to 8 listeners. There’s also a companion Windows app. I built it with Claude Code for AI-assisted development.</p>
       <p class="stack">Java · Android · C# · Audio streaming · Claude Code</p>
+    </div>
+  </article>
+
+  <article class="case" id="case-omnirag" data-reveal>
+    <header>
+      <h3>OmniRAG</h3>
+      <p class="meta">Seven RAG architectures, side by side · <a href="https://github.com/Misbahh04/omnirag" target="_blank" rel="noopener">Code on GitHub</a></p>
+    </header>
+    <div class="case-body">
+      <p>OmniRAG is one app that runs seven RAG architectures on the same PDFs: Naive, Advanced, HyDE, Corrective RAG, Self-RAG, Agentic and GraphRAG. For each one it shows the answer with clickable citations, which pipeline stages it used, and how many LLM calls, tokens and seconds it cost. A router reads each question, picks the architecture that suits it and says why.</p>
+      <p>Agentic RAG is a LangGraph loop that plans its own searches. GraphRAG extracts an entity graph, groups it into communities and answers “main themes” questions from their summaries. An eval page writes test questions from your documents and has an LLM judge score every architecture for correctness and faithfulness.</p>
+      <p class="stack">Python · FastAPI · Gemini · LangGraph · NetworkX · BM25 · React · TypeScript</p>
     </div>
   </article>
 
@@ -382,6 +405,7 @@
     <thead class="sr-only"><tr><th>What</th><th>Where</th><th>City</th><th>When</th></tr></thead>
     <tbody>
       <tr data-reveal><td>Generative AI Intern</td><td>SmartBridge</td><td>Hyderabad</td><td>Oct 2026 – now</td></tr>
+      <tr data-reveal><td>OmniRAG</td><td>Own project</td><td>Python, React</td><td>Dec 2026</td></tr>
       <tr data-reveal><td>SplitBuds v0.10</td><td>Own project</td><td>Android, Windows</td><td>In progress</td></tr>
       <tr data-reveal><td>B.Tech, Data Science</td><td>Lords Institute</td><td>Hyderabad</td><td>Sep 2022 – Jun 2026</td></tr>
       <tr data-reveal class="tl-note"><td colspan="4">Coursework: algorithms, DBMS, operating systems, networks, AI, machine learning, software engineering</td></tr>
